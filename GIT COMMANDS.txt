@@ -1,0 +1,36 @@
+GIT COMMANDS
+
+Step 1 (Set Git username):
+git config --global user.name "Biswojit Sahoo"
+
+
+Step 2 (Set Git email):
+git config --global user.email "biswojitsahoo@42gmail.com"
+
+
+Step 3 (Initialize Git):
+git init
+
+
+Step 4 (Change branch to main):
+git branch -M main
+
+
+Step 5 (Connect to GitHub repository):
+git remote add origin https://github.com/BiswojitSahooWorks/python.git
+
+
+Step 6 (Verify GitHub connection):
+git remote -v
+
+
+Step 7 (Add files):
+git add .
+
+
+Step 8 (Commit files):
+git commit -m "Update Python practice files"
+
+
+Step 9 (Push files to GitHub):
+git push -u origin main
